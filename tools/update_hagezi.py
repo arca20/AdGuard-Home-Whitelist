@@ -56,6 +56,12 @@ MAPPING = {
     "twitch": ["twitch.tv"],
 }
 
+# Regeln, die bewusst NICHT uebernommen werden. Eine Freigabeliste gewinnt in AdGuard Home
+# immer, deshalb laesst sich eine Adresse nur sperren, indem ihre Freigabe hier wegfaellt.
+EXCLUDE = {
+    "ad.doubleclick.net",     # Klickzaehler und Bannerserver von Google Campaign Manager
+}
+
 MARK = "(generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)"
 BLOCK = re.compile(r"\n?!\n! >>> HaGeZi [^\n]*\n.*?! <<< HaGeZi[^\n]*\n", re.S)
 REST_FILES = {
@@ -98,6 +104,8 @@ def main():
                 continue
             seen.add(rule)
             domain = re.match(r"@@\|\|([^\^$]+)", rule).group(1).lower()
+            if domain in EXCLUDE:
+                continue
             per_service.setdefault(service_for(domain) or rest, []).append(rule)
         for service, lines in per_service.items():
             blocks.setdefault(service, []).append((label, fname, lines))

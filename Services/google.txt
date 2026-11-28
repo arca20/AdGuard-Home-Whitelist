@@ -52,7 +52,6 @@
 !
 ! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
 ! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
-@@||ad.doubleclick.net^
 @@||adservice.google.*^
 @@||clickserve.dartsearch.net^
 @@||www.googleadservices.com^

@@ -183,7 +183,9 @@ In AdGuard Home unter **Filter → DNS-Sperrlisten → Sperrliste hinzufügen �
 | --- | --- | --- |
 | Tracking und Telemetrie | 248 Regeln zu Tracking und Telemetrie großer Anbieter (Apple, Samsung, Xiaomi, Yahoo, Yandex, TikTok u. a.), nach Anbieter gegliedert. Übernommen aus der dontobi-Blacklist. | [Blocklists/tracking.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Blocklists/tracking.txt) |
 
-Die Liste „Affiliate- und Werbelinks" gibt absichtlich Werbe- und Affiliate-Links frei, damit Klicks auf Google-Shopping-Anzeigen, Deal- und Newsletter-Links funktionieren. Dieselbe Aufgabe haben die HaGeZi-Blöcke in `google.txt` (z. B. `ad.doubleclick.net`, `www.googleadservices.com`) und `amazon.txt`. Wer das nicht braucht, schaltet die Liste ab und blockt dadurch mehr.
+Die Liste „Affiliate- und Werbelinks" gibt absichtlich Werbe- und Affiliate-Links frei, damit Klicks auf Google-Shopping-Anzeigen, Deal- und Newsletter-Links funktionieren. Dieselbe Aufgabe haben die HaGeZi-Blöcke in `google.txt` (z. B. `www.googleadservices.com`) und `amazon.txt`. Wer das nicht braucht, schaltet die Liste ab und blockt dadurch mehr.
+
+Nicht übernommen wird die Freigabe für `ad.doubleclick.net`: Die Adresse bleibt gesperrt, Links, die über sie weiterleiten, führen auf eine Fehlerseite. Solche Ausnahmen stehen in `EXCLUDE` in `tools/update_hagezi.py`.
 
 ## Was die Hauptlisten freigeben und was gesperrt bleibt
 
