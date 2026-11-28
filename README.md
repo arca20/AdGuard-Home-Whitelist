@@ -211,7 +211,7 @@ Einzelne eigene Freigaben oder Sperren ohne Dienstbezug gehören nicht in dieses
 | Regel | Wirkung |
 | --- | --- |
 | `@@\|\|beispiel.de^` | Gibt `beispiel.de` und alle Unterdomains frei. |
-| `@@\|\|beispiel.de^$important` | Wie oben, setzt sich aber auch gegen Sperrregeln mit `$important` durch. Nur verwenden, wenn die einfache Form nicht reicht. |
+| `@@\|\|beispiel.de^$important` | In einer Freigabeliste gleichbedeutend mit der einfachen Form. Der Zusatz steht nur in übernommenen Regeln. |
 | `\|\|beispiel.de^` | Sperrt `beispiel.de` und alle Unterdomains. Gehört in eine Sperrliste, nicht in eine Freigabeliste. |
 | `! Text` | Kommentar. Eine Regel mit vorangestelltem `! ` ist abgeschaltet. |
 
@@ -279,14 +279,10 @@ Die Ratenbegrenzung von AdGuard Home steht ab Werk auf 20 Anfragen pro Sekunde u
 
 ### Rangfolge der Regeln
 
-Von stark nach schwach:
+1. **Freigabelisten gewinnen immer.** Steht eine Domain in einer abonnierten Freigabeliste, wird sie durchgelassen, egal was Sperrlisten oder eigene Regeln sagen. Auch eine Sperrregel mit `$important` kommt dagegen nicht an (am 2026-11-28 getestet).
+2. Innerhalb der Sperrlisten und der eigenen Regeln gilt von stark nach schwach: Freigabe mit `$important`, Sperre mit `$important`, Freigabe, Sperre.
 
-1. Freigabe mit `$important`
-2. Sperre mit `$important`
-3. Freigabe
-4. Sperre
-
-Eine einfache Freigabe schlägt also jede normale Sperrregel. `$important` ist nur nötig, wenn die Sperrregel selbst `$important` trägt.
+Wer eine freigegebene Domain doch sperren will, muss deshalb die Freigabe aus der Liste nehmen. Eine zusätzliche Sperrregel reicht nicht. In einer Freigabeliste hat `$important` keine zusätzliche Wirkung.
 
 ## Empfohlene Einstellungen in AdGuard Home
 
