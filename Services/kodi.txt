@@ -1,0 +1,8 @@
+! Title: KODi
+! Description: Freigaben fuer KODi, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|kodi.tv^$important
+@@|themoviedb.com^$important
+@@|thetvdb.com^$important

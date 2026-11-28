@@ -1,0 +1,8 @@
+! Title: Ubisoft Connect
+! Description: Freigaben fuer Ubisoft Connect, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|ubi.com^$important
+@@|ubisoftconnect.com^$important
+@@|uplay.com^$important

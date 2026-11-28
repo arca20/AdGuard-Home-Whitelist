@@ -1,0 +1,36 @@
+! Title: Spotify
+! Description: Freigaben fuer Spotify, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|ap.spotify.com^$important
+@@|apresolve.spotify.com^$important
+@@|audio-ake.spotify.com.edgesuite.net^$important
+@@|audio4-ak.spotify.com.edgesuite.net^$important
+@@|audio4-fa.scdn.co^$important
+@@|market.spotify.com^$important
+@@|mobile-ap.spotify.com^$important
+@@|open.spotify.com^$important
+@@|pscdn.co^$important
+@@|scdn.co^$important
+@@|spclient.wg.spotify.com^$important
+@@|spotify.com.edgesuite.net^$important
+@@|spotify.com^$important
+@@|spotify.demdex.net^$important
+@@|spotify.edgekey.net^$important
+@@|spotify.map.fastly.net^$important
+@@|spotifycdn.net^$important
+@@|spotilocal.com^$important
+@@|upgrade.scdn.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||open.spotify.com^
+@@||wl.spotify.com^
+! <<< HaGeZi Referral
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||spoti.fi^
+@@||spotify.link^
+! <<< HaGeZi URL-Shortener

@@ -1,0 +1,17 @@
+! Title: Twitter
+! Description: Freigaben fuer Twitter, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|pbs.twimg.com^$important
+@@|t.co^$important
+@@|twimg.com^$important
+@@|twitter.com^$important
+@@|twitter.map.fastly.net^$important
+@@|twttr.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||analytics.twitter.com^
+@@||t.co^
+! <<< HaGeZi Referral

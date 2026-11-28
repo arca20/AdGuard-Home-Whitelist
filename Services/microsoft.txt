@@ -1,0 +1,86 @@
+! Title: Microsoft
+! Description: Freigaben fuer Microsoft, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|1drv.com^$important
+@@|1drv.ms^$important
+@@|api.asm.skype.com^$important
+@@|api.teams.skype.com^$important
+@@|api3.cc.skype.com^$important
+@@|apps.skype.com^$important
+@@|aspnetcdn.com^$important
+@@|c.s-microsoft.com^$important
+@@|client-s.gateway.messenger.live.com^$important
+@@|clientconfig.passport.net^$important
+@@|ctldl.windowsupdate.com^$important
+@@|dev.virtualearth.net^$important
+@@|displaycatalog.mp.microsoft.com^$important
+@@|dl.delivery.mp.microsoft.com^$important
+@@|dns.msftncsi.com^$important
+@@|docs.live.net^$important
+@@|download.visualstudio.microsoft.com^$important
+@@|download.windowsupdate.com^$important
+@@|ecn.dev.virtualearth.net^$important
+@@|emdl.ws.microsoft.com^$important
+@@|g.live.com^$important
+@@|geo-prod.do.dsp.mp.microsoft.com^$important
+@@|i.s-microsoft.com^$important
+@@|ic3.events.data.microsoft.com^$important
+@@|img.teams.skype.com^$important
+@@|install.appcenter.ms^$important
+@@|live.com^$important
+@@|login.live.com^$important
+@@|login.microsoftonline.com^$important
+@@|login.windows.net^$important
+@@|logincdn.msauth.net^$important
+@@|microsoftonline.com^$important
+@@|msftncsi.com^$important
+@@|neu1-urlp.secure.skypeassets.com^$important
+@@|nexusrules.officeapps.live.com^$important
+@@|office.com^$important
+@@|office.net^$important
+@@|office365.com^$important
+@@|officeclient.microsoft.com^$important
+@@|onedrive.com^$important
+@@|onedrive.live.com^$important
+@@|outlook.com^$important
+@@|outlook.live.com^$important
+@@|outlook.office365.com^$important
+@@|p.sfx.ms^$important
+@@|pricelist.skype.com^$important
+@@|products.office.com^$important
+@@|s.gateway.messenger.live.com^$important
+@@|self.events.data.microsoft.com^$important
+@@|sharepoint.com^$important
+@@|skyapi.live.net^$important
+@@|static-asm.secure.skypeassets.com^$important
+@@|storage.live.com^$important
+@@|t0.ssl.ak.dynamic.tiles.virtualearth.net^$important
+@@|t0.ssl.ak.tiles.virtualearth.net^$important
+@@|teams.events.data.microsoft.com^$important
+@@|teams.microsoft.com^$important
+@@|ui.skype.com^$important
+@@|urlp.asm.skype.com^$important
+@@|web.vortex.data.microsoft.com^$important
+@@|weu1-api.asm.skype.com^$important
+@@|win10.ipv6.microsoft.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||c.msn.com^
+@@||c.office.com^
+@@||click.microsoft*.com^
+@@||email.microsoft*.com^
+@@||email.office.com^
+@@||engage.windows.com^
+@@||go.microsoft.com^
+@@||mail.onedrive.com^
+@@||target.microsoft.com^
+! <<< HaGeZi Referral
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||1drv.ms^
+@@||msft.it^
+! <<< HaGeZi URL-Shortener

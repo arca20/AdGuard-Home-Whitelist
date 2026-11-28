@@ -1,0 +1,17 @@
+! Title: Aliexpress
+! Description: Freigaben fuer Aliexpress, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|ae01.alicdn.com^$important
+@@|campaign.aliexpress.com^$important
+@@|login.aliexpress.com^$important
+@@|sale.aliexpress.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||alitems.co^
+@@||alitems.site^
+@@||campaign.aliexpress.com^
+@@||click.aliexpress.com^
+! <<< HaGeZi Referral

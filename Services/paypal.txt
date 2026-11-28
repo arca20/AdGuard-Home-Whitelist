@@ -1,0 +1,12 @@
+! Title: PayPal
+! Description: Freigaben fuer PayPal, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|c.paypal.com^$important
+@@|epidm.edgesuite.net^$important
+@@|epl.paypal-communication.com^$important
+@@|images.ctfassets.net^$important
+@@|paypal.com^$important
+@@|paypalobjects.com^$important
+@@|t.paypal.com^$important

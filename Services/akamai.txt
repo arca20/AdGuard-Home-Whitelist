@@ -1,0 +1,27 @@
+! Title: Akamai Technologies
+! Description: Freigaben fuer Akamai Technologies, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|akadns.net^$important
+@@|akamai.net^$important
+@@|akamaihd.net^$important
+@@|akamaitechnologies.com^$important
+@@|akamaized.net^$important
+@@|audio-ak-spotify-com.akamaized.net^$important
+@@|audio-akp-bbr-spotify-com.akamaized.net^$important
+@@|audio4-ak-spotify-com.akamaized.net^$important
+@@|dssott.com.akamaized.net^$important
+@@|epicgames-download1.akamaized.net^$important
+@@|fbcdn-creative-a.akamaihd.net^$important
+@@|gdmf.apple.com.akadns.net^$important
+@@|heads-ak-spotify-com.akamaized.net^$important
+@@|iadsdk.apple.com.akadns.net^$important
+@@|init-p01md-lb.push-apple.com.akadns.net^$important
+@@|iphone-ld.origin-apple.com.akadns.net^$important
+@@|lastfm-img2.akamaized.net^$important
+@@|np-edge-cdn.itunes-apple.com.akadns.net^$important
+@@|spotify-com.akamaized.net^$important
+@@|ubistatic3-a.akamaihd.net^$important
+@@|uts-api-cdn.itunes-apple.com.akadns.net^$important
+@@|widget-cdn.rpxnow.com^$important

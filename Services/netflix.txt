@@ -1,0 +1,27 @@
+! Title: Netflix
+! Description: Netflix hosts that are on blocklists but that Netflix apps need.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Reviewed: 2026-11-28
+!
+! --- Blocked by AdGuard DNS filter. Reported effect: titles do not load at all (e.g. on LG TVs).
+@@||logs.netflix.com^
+!
+! --- Blocked by AdGuard DNS filter. Reported effect: resume position is lost.
+@@||ichnaea.netflix.com^
+@@||ichnaea-web.netflix.com^
+!
+! --- Opt-in: blocked today, no confirmed breakage. Enable only if Netflix misbehaves.
+! @@||customerevents.netflix.com^
+!
+! --- Uebernommen von dontobi (unveraendert)
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+@@|api-global.netflix.com^$important
+@@|appboot.netflix.com^$important
+@@|netflix.com^$important
+@@|nflxext.com^$important
+@@|nflximg.com^$important
+@@|nflximg.net^$important
+@@|nflxso.net^$important
+@@|nflxvideo.net^$important
+@@|nrdp.prod.ftl.netflix.com^$important
+@@|secure.netflix.com^$important

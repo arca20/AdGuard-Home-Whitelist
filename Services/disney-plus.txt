@@ -1,0 +1,21 @@
+! Title: Disney+
+! Description: Freigaben fuer Disney+, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|bamgrid.com^$important
+@@|cdn.registerdisney.go.com^$important
+@@|cws-iad1.conviva.com^$important
+@@|cws-sjc2.conviva.com^$important
+@@|cws.conviva.com^$important
+@@|disney-plus.net^$important
+@@|disney-portal.my.onetrust.com^$important
+@@|disney.demdex.net^$important
+@@|disneyplus.bn5x.net^$important
+@@|disneyplus.com.ssl.sc.omtrdc.net^$important
+@@|disneyplus.com^$important
+@@|dssott.com^$important
+@@|livepassdl.conviva.com^$important
+@@|pings.conviva.com^$important
+@@|vod-l3c-eu-north-2.media.dssott.com.c.footprint.net^$important
+@@|zee.cws.conviva.com^$important

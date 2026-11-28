@@ -1,0 +1,19 @@
+! Title: Dropbox
+! Description: Freigaben fuer Dropbox, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|dl.dropbox.com^$important
+@@|dl.dropboxusercontent.com^$important
+@@|dropbox-dns.com^$important
+@@|dropbox.com^$important
+@@|dropboxapi.com^$important
+@@|dropboxstatic.com^$important
+@@|getdropbox.com^$important
+@@|ns1.dropbox.com^$important
+@@|ns2.dropbox.com^$important
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||db.tt^
+! <<< HaGeZi URL-Shortener

@@ -1,0 +1,27 @@
+! Title: DAZN
+! Description: Freigaben fuer DAZN, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|authentication-prod-eu-central-1.ar.indazn.com^$important
+@@|authentication-prod.ar.indazn.com^$important
+@@|dazn.com^$important
+@@|epg.discovery.indazn.com^$important
+@@|experiments-api.acc.indazn.com^$important
+@@|favouritesv2.discovery.indazn.com^$important
+@@|follow-shortcuts.discovery.indazn.com^$important
+@@|image.discovery.indazn.com^$important
+@@|onboarding.indazn.com^$important
+@@|p-rail.discovery.indazn.com^$important
+@@|pkg.fe.indazn.com^$important
+@@|pubby.indazn.com^$important
+@@|rail-router.discovery.indazn.com^$important
+@@|rails.discovery.indazn.com^$important
+@@|resource-strings.acc.indazn.com^$important
+@@|segmentation-service-eu-central-1.discovery.indazn.com^$important
+@@|segmentation-service.discovery.indazn.com^$important
+@@|spolo-public-api-global.acc.indazn.com^$important
+@@|static.dazndn.com^$important
+@@|tags.dazn.com^$important
+@@|user-profile.ar.indazn.com^$important
+@@|youth-protect.discovery.indazn.com^$important

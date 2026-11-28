@@ -1,0 +1,27 @@
+! Title: Xiaomi
+! Description: Freigaben fuer Xiaomi, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|adv.sec.intl.miui.com^$important
+@@|api.account.xiaomi.com^$important
+@@|api.device.xiaomi.net^$important
+@@|api.micloud.xiaomi.net^$important
+@@|api.sec.intl.miui.com^$important
+@@|au.ff.avast.sec.miui.com^$important
+@@|authbe.sec.intl.miui.com^$important
+@@|bigota.d.miui.com^$important
+@@|data.sec.miui.com^$important
+@@|f1.market.xiaomi.com^$important
+@@|f2.market.xiaomi.com^$important
+@@|f3.market.xiaomi.com^$important
+@@|f4.market.xiaomi.com^$important
+@@|f5.market.xiaomi.com^$important
+@@|file.market.xiaomi.com^$important
+@@|sa.api.intl.miui.com^$important
+@@|t1.market.xiaomi.com^$important
+@@|t2.market.xiaomi.com^$important
+@@|t3.market.xiaomi.com^$important
+@@|t4.market.xiaomi.com^$important
+@@|t5.market.xiaomi.com^$important
+@@|zhuti.xiaomi.com^$important

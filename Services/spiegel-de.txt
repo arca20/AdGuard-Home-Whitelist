@@ -1,0 +1,8 @@
+! Title: Spiegel.de
+! Description: Freigaben fuer Spiegel.de, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|sourcepoint.mgr.consensu.org^$important
+@@|message331-fra.sp-prod.net^$important
+@@|spiegel-de.spiegel.de^$important

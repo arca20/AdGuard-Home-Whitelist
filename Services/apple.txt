@@ -1,0 +1,30 @@
+! Title: Apple
+! Description: Freigaben fuer Apple, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|apple-dns.net^$important
+@@|apple.com^$important
+@@|appleid.apple.com^$important
+@@|ax.phobos.apple.com.edgesuite.net^$important
+@@|cdn-apple.com^$important
+@@|gateway.fe.apple-dns.net^$important
+@@|icloud.com^$important
+@@|itunes.apple.com^$important
+@@|itunes.com^$important
+@@|music.apple.com^$important
+@@|mzstatic.com^$important
+@@|ocsp.apple.com^$important
+@@|play.itunes.apple.com.edgesuite.net^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||autolinkmaker.itunes.apple.com^
+@@||c.apple.com^
+@@||geo.itunes.apple.com^
+! <<< HaGeZi Referral
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||apple.co^
+! <<< HaGeZi URL-Shortener

@@ -1,0 +1,8 @@
+! Title: Otto
+! Description: Freigaben fuer Otto, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|i.otto.de^$important
+@@|pxc.otto.de^$important
+@@|tp.otto.de^$important

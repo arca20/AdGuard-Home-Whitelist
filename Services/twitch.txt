@@ -1,0 +1,15 @@
+! Title: Twitch
+! Description: Freigaben fuer Twitch, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|api.twitch.tv^$important
+@@|ext-twitch.tv^$important
+@@|jtvnw.net^$important
+@@|static-cdn.jtvnw.net^$important
+@@|supervisor.ext-twitch.tv^$important
+@@|ttvnw.net^$important
+@@|twitch.map.fastly.net^$important
+@@|twitch.tv^$important
+@@|twitchcdn.net^$important
+@@|twitchsvc.net^$important

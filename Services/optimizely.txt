@@ -1,0 +1,8 @@
+! Title: Optimizely
+! Description: Freigaben fuer Optimizely, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|cdn.optimizely.com^$important
+@@|cdn2.optimizely.com^$important
+@@|cdn3.optimizely.com^$important

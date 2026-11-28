@@ -1,0 +1,10 @@
+! Title: Sonarr
+! Description: Freigaben fuer Sonarr, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|apt.sonarr.tv^$important
+@@|download.sonarr.tv^$important
+@@|forums.sonarr.tv^$important
+@@|services.sonarr.tv^$important
+@@|skyhook.sonarr.tv^$important

@@ -1,0 +1,24 @@
+! Title: Samsung (Galaxy phones, Galaxy Store, wearables)
+! Description: No allow rules needed. Samsung hosts on blocklists are tracking/diagnostics.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Reviewed: 2026-11-28
+!
+! --- Opt-in: Galaxy Store tracking host. Enable only if Galaxy Store stops working.
+! @@||ureca.samsungapps.com^
+!
+! --- Opt-in: Samsung Accessory Service (Galaxy Watch / Buds pairing) uses dqa.samsung.com.
+! @@||dc.dqa.samsung.com^
+!
+! --- Telemetry / diagnostics, reported safe to block.
+! @@||dls.di.atlas.samsung.com^
+! @@||dc.di.atlas.samsung.com^
+!
+! --- Uebernommen von dontobi (unveraendert)
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+@@|cdn.samsungcloudsolution.com^$important
+@@|time.samsungcloudsolution.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||t.email*.samsung.ca^
+! <<< HaGeZi Referral

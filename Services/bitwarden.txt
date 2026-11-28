@@ -1,0 +1,12 @@
+! Title: Bitwarden
+! Description: Freigaben fuer Bitwarden, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|api.bitwarden.com^$important
+@@|bitwarden.com^$important
+@@|help.bitwarden.com^$important
+@@|icons.bitwarden.net^$important
+@@|identity.bitwarden.com^$important
+@@|notifications.bitwarden.com^$important
+@@|vault.bitwarden.com^$important

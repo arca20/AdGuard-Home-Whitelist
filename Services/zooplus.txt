@@ -1,0 +1,7 @@
+! Title: ZooPlus
+! Description: Freigaben fuer ZooPlus, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|shop-cdn-m.mediazs.com^$important
+@@|shop-public-cdn.mediazs.com^$important

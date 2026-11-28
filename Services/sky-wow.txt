@@ -1,0 +1,20 @@
+! Title: Sky Ticket (WOW)
+! Description: Freigaben fuer Sky Ticket (WOW), uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|agg.oogwayintl.sky.com^$important
+@@|d3sawt37qbqwk0.cloudfront.net^$important
+@@|de.imageservice.sky.com^$important
+@@|dpm.demdex.net^$important
+@@|eu.api.atom.sky.com^$important
+@@|graphql.ott.sky.com^$important
+@@|hlsvod.p.lb.skycdn.de^$important
+@@|id.sky.de^$important
+@@|mytv.api.nowtv.com^$important
+@@|niio-sgwl.skyanywhere.com^$important
+@@|ott-sgw.skyanywhere.com^$important
+@@|p.sky.com^$important
+@@|persona-store.sky.com^$important
+@@|s.mzstatic.com^$important
+@@|wowtv.de^$important

@@ -1,0 +1,17 @@
+! Title: Amazfit / Huami / Zepp
+! Description: Freigaben fuer Amazfit / Huami / Zepp, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|account.huami.com^$important
+@@|account-de.huami.com^$important
+@@|account-de2.huami.com^$important
+@@|api-mifit.huami.com^$important
+@@|api-mifit-de.huami.com^$important
+@@|api-mifit-de2.huami.com^$important
+@@|api-user.huami.com^$important
+@@|api.amazfit.com^$important
+@@|auth-de.huami.com^$important
+@@|auth-de2.huami.com^$important
+@@|de.api.io.mi.com^$important
+@@|us.statusapi.micloud.xiaomi.net^$important

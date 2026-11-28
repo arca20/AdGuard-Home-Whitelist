@@ -1,0 +1,73 @@
+! Title: XBOX
+! Description: Freigaben fuer XBOX, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|achievements.xboxlive.com^$important
+@@|activityhub.xboxlive.com^$important
+@@|arc.msn.com^$important
+@@|attestation.xboxlive.com^$important
+@@|avatarv3.xboxlive.com^$important
+@@|avty.xboxlive.com^$important
+@@|cert.mgt.xboxlive.com^$important
+@@|chatfd.xboxlive.com^$important
+@@|client.wns.windows.com^$important
+@@|clubhub.xboxlive.com^$important
+@@|collections.mp.microsoft.com^$important
+@@|comments.xboxlive.com^$important
+@@|def-vef.xboxlive.com^$important
+@@|dlassets-ssl.xboxlive.com^$important
+@@|editorial.xboxlive.com^$important
+@@|eds.xboxlive.com^$important
+@@|eplists.xboxlive.com^$important
+@@|fe3cr.delivery.mp.microsoft.com^$important
+@@|help.ui.xboxlive.com^$important
+@@|img-prod-cms-rt-microsoft-com.akamaized.net^$important
+@@|leaderboards.xboxlive.com^$important
+@@|licensing.mp.microsoft.com^$important
+@@|licensing.xboxlive.com^$important
+@@|login.live.com^$important
+@@|mediahub.xboxlive.com^$important
+@@|mixer.com^$important
+@@|notificationinbox.xboxlive.com^$important
+@@|notifier.xboxlive.com^$important
+@@|notify.xboxlive.com^$important
+@@|ocsp.digicert.com^$important
+@@|ocsp.msocsp.com^$important
+@@|peoplehub.xboxlive.com^$important
+@@|plaid.xboxservices.com^$important
+@@|privacy.xboxlive.com^$important
+@@|profile.xboxlive.com^$important
+@@|pti.store.microsoft.com^$important
+@@|rta.xboxlive.com^$important
+@@|sessiondirectory.xboxlive.com^$important
+@@|settings-win.data.microsoft.com^$important
+@@|slscr.update.microsoft.com^$important
+@@|social.xboxlive.com^$important
+@@|storeedgefd.dsx.mp.microsoft.com^$important
+@@|title.auth.xboxlive.com^$important
+@@|title.mgt.xboxlive.com^$important
+@@|titlehub.xboxlive.com^$important
+@@|titlestorage.xboxlive.com^$important
+@@|update.xboxlive.com^$important
+@@|user.auth.xboxlive.com^$important
+@@|userpresence.xboxlive.com^$important
+@@|userstats.xboxlive.com^$important
+@@|usertitles.xboxlive.com^$important
+@@|v10.events.data.microsoft.com^$important
+@@|v20.events.data.microsoft.com^$important
+@@|xblmessaging.xboxlive.com^$important
+@@|xbox-dash-public.rec.mp.microsoft.com^$important
+@@|xbox-global.ifs.windows.com^$important
+@@|xbox-guide-public.rec.mp.microsoft.com^$important
+@@|xbox.ipv6.microsoft.com^$important
+@@|xboxexperiencesprod.experimentation.xboxlive.com^$important
+@@|xccs.xboxlive.com^$important
+@@|xflight.xboxlive.com^$important
+@@|xkms.xboxlive.com^$important
+@@|xsts.auth.xboxlive.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||engage.xbox.com^
+! <<< HaGeZi Referral

@@ -1,0 +1,8 @@
+! Title: Home Connect (Bosch / Siemens)
+! Description: Freigaben fuer Home Connect (Bosch / Siemens), uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|bshg.sc.omtrdc.net^$important
+@@|device-api.asnapieu.com^$important
+@@|remote-data.asnapieu.com^$important

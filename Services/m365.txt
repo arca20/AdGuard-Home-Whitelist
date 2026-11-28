@@ -1,0 +1,108 @@
+! Title: M365 (Teams, SharePoint, OneDrive, Outlook, Office)
+! Description: Pflicht-Endpunkte von Microsoft 365, erzeugt aus Microsofts offiziellem Endpunkt-Feed.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://endpoints.office.com/endpoints/worldwide (nur als erforderlich markierte Eintraege, nur Microsoft-Domains)
+! Generated: 2026-11-28 by tools/update_m365.py - nicht von Hand bearbeiten
+!
+! Hinweis: Microsoft fuehrt *.events.data.microsoft.com und *.aria.microsoft.com (Telemetrie) als ERFORDERLICH.
+! Bewusst nicht enthalten: das optionale pauschale *.microsoft.com, c.bing.com, clarity.ms, bat.bing.com, Werbe-SDKs.
+!
+! --- Microsoft 365 Common and Office Online
+@@||aadrm.com^
+@@||account.activedirectory.windowsazure.com^
+@@||accounts.accesscontrol.windows.net^
+@@||activation.sls.microsoft.com^
+@@||activity.windows.com^
+@@||admin.microsoft.com^
+@@||ajax.aspnetcdn.com^
+@@||amp.azure.net^
+@@||apis.live.net^
+@@||appsforoffice.microsoft.com^
+@@||aria.microsoft.com^
+@@||auth.gfx.ms^
+@@||auth.microsoft.com^
+@@||autologon.microsoftazuread-sso.com^
+@@||azure-apim.net^
+@@||azurerms.com^
+@@||c1.microsoft.com^
+@@||cdn.onenote.net^
+@@||clientconfig.microsoftonline-p.net^
+@@||cloud.microsoft^
+@@||compliance.microsoft.com^
+@@||cortana.ai^
+@@||crl.microsoft.com^
+@@||defender.microsoft.com^
+@@||dgps.support.microsoft.com^
+@@||docs.microsoft.com^
+@@||ecn.dev.virtualearth.net^
+@@||enterpriseregistration.windows.net^
+@@||events.data.microsoft.com^
+@@||flow.microsoft.com^
+@@||go.microsoft.com^
+@@||graph.microsoft.com^
+@@||graph.windows.net^
+@@||hip.live.com^
+@@||informationprotection.azure.com^
+@@||informationprotection.hosting.portal.azure.net^
+@@||login.microsoft.com^
+@@||login.windows.net^
+@@||microsoftonline-p.com^
+@@||microsoftonline.com^
+@@||msauth.net^
+@@||msauthimages.net^
+@@||mscrl.microsoft.com^
+@@||msdn.microsoft.com^
+@@||msecnd.net^
+@@||msftauth.net^
+@@||msftauthimages.net^
+@@||msftidentity.com^
+@@||o365weve.com^
+@@||office.com^
+@@||office.live.com^
+@@||office.net^
+@@||office15client.microsoft.com^
+@@||office365.com^
+@@||officeapps.live.com^
+@@||officecdn.microsoft.com^
+@@||officeclient.microsoft.com^
+@@||officepreviewredir.microsoft.com^
+@@||officeredir.microsoft.com^
+@@||onenote.com^
+@@||oneocsp.microsoft.com^
+@@||otelrules.azureedge.net^
+@@||phonefactor.net^
+@@||portal.cloudappsecurity.com^
+@@||powerapps.com^
+@@||powerautomate.com^
+@@||purview.microsoft.com^
+@@||r.office.microsoft.com^
+@@||security.microsoft.com^
+@@||shellprod.msocdn.com^
+@@||static.microsoft^
+@@||technet.microsoft.com^
+@@||usercontent.microsoft^
+@@||www.microsoft.com^
+@@||www.microsoft365.com^
+@@||www.onedrive.com^
+!
+! --- Microsoft Teams
+@@||aka.ms^
+@@||keydelivery.mediaservices.windows.net^
+@@||lync.com^
+@@||skype.com^
+@@||streaming.mediaservices.windows.net^
+@@||teams.microsoft.com^
+!
+! --- SharePoint Online and OneDrive for Business
+@@||admin.onedrive.com^
+@@||g.live.com^
+@@||oneclient.sfx.ms^
+@@||sharepoint.com^
+@@||sharepointonline.com^
+@@||svc.ms^
+@@||wns.windows.com^
+!
+! --- Exchange Online
+@@||mx.microsoft^
+@@||onmicrosoft.com^
+@@||outlook.com^

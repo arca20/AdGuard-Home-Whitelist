@@ -1,0 +1,6 @@
+! Title: Corona Warn App
+! Description: Freigaben fuer Corona Warn App, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|svc90.main.px.t-online.de^$important

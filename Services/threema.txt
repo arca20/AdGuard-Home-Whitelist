@@ -1,0 +1,9 @@
+! Title: Threema
+! Description: Freigaben fuer Threema, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|ds-apip.threema.ch^$important
+@@|ds-blobp-24.threema.ch^$important
+@@|ds.g-86.0.threema.ch^$important
+@@|threema.ch^$important

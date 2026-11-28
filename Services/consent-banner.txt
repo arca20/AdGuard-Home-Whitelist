@@ -1,0 +1,28 @@
+! Title: Cookie-Banner und Seiten-Bausteine
+! Description: Gibt Cookie-Banner-Dienste und eine Programmbibliothek frei, die von manchen Sperrlisten gesperrt werden. Ohne sie bleiben manche Webseiten leer oder lassen sich nicht bedienen.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Reviewed: 2026-11-28
+!
+! --- Cookie-Banner-Dienste (Einwilligungs-Dialoge)
+@@||cookiebot.com^
+@@||cdn.cookielaw.org^
+@@||cdn-au.onetrust.com^
+@@||geolocation.onetrust.com^
+@@||cookiepro.com^
+@@||consent.trustarc.com^
+@@||sdk.privacy-center.org^
+@@||cmp.uniconsent.com^
+@@||edge.uniconsent.com^
+@@||directory.cookieyes.com^
+@@||privacy.gatekeeperconsent.com^
+@@||the.gatekeeperconsent.com^
+!
+! --- Programmbibliothek fuer Animationen und Spiele auf Webseiten
+@@||code.createjs.com^
+!
+! --- Option: Google Tag Manager. Laedt auf vielen Seiten Inhalte nach, zieht aber vor allem Tracking nach.
+! --- Nur aktivieren, wenn eine Seite ohne ihn nicht funktioniert.
+! @@||www.googletagmanager.com^
+!
+! --- Bleiben gesperrt (reine Protokollierung der Banner-Dienste): log.cookieyes.com,
+! --- consentlog.cookieyes.com, hits-i.iubenda.com

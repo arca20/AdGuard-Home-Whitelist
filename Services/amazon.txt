@@ -1,0 +1,140 @@
+! Title: Amazon (Alexa, Echo, Fire TV, Prime Video, Shop)
+! Description: Keeps Amazon devices and Prime Video working while Amazon ads stay blocked.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Reviewed: 2026-11-28
+!
+! --- On blocklists, but users report Prime Video failing to start on TV devices when blocked.
+@@||unagi-eu.amazon.com^
+@@||unagi-na.amazon.com^
+!
+! --- Safety net: not on any blocklist today. Community reports say Alexa / Fire TV
+! --- stop working or show "no network" when these are blocked.
+@@||api.amazonalexa.com^
+@@||fireoscaptiveportal.com^
+@@||dp-discovery-na-ext.amazon.com^
+@@||arcus-uswest.amazon.com^
+@@||dcape-na.amazon.com^
+@@||msh.amazon.com^
+!
+! --- Stay blocked on purpose (ads / telemetry): advertising.amazon.dev, amazon-adsystem.com,
+! --- mads-eu.amazon.com, adskit.juno.alexa.amazon.dev, client-telemetry.amazonalexa.com
+!
+! --- Uebernommen von dontobi (unveraendert)
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+@@|a4k.amazon.com^$important
+@@|aiv-cdn.net.c.footprint.net^$important
+@@|aiv-cdn.net^$important
+@@|aiv-delivery.net^$important
+@@|amazonaws.com^$important
+@@|amazonvideo.com^$important
+@@|amzn.com^$important
+@@|amzn.to^$important
+@@|atv-ext.amazon.com^$important
+@@|atv-ps.amazon.com^$important
+@@|audible.ca^$important
+@@|audible.com^$important
+@@|audible.custhelp.com^$important
+@@|cloudfront.net^$important
+@@|d25xi40x97liuc.cloudfront.net^$important
+@@|d2c8v52ll5s99u.cloudfront.net^$important
+@@|d2gatte9o95jao.cloudfront.net^$important
+@@|device-messaging-na.amazon.com^$important
+@@|device-metrics-us-2.amazon.com^$important
+@@|device-metrics-us.amazon.com^$important
+@@|dmqdd6hw24ucf.cloudfront.net^$important
+@@|dogvgb9ujhybx.cloudfront.net^$important
+@@|eu.api.amazonvideo.com^$important
+@@|fls-eu.amazon.com^$important
+@@|fls-na.amazon.com^$important
+@@|images-amazon.com^$important
+@@|kindle-time.amazon.com^$important
+@@|media-amazon.com^$important
+@@|primevideo.com^$important
+@@|s3.amazonaws.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||a9.com^
+@@||aax-eu-retail-direct.amazon-adsystem.com^
+@@||aax-eu-zaz.amazon.co.uk^
+@@||aax-eu-zaz.amazon.com.tr^
+@@||aax-eu-zaz.amazon.es^
+@@||aax-eu-zaz.amazon.fr^
+@@||aax-eu-zaz.amazon.in^
+@@||aax-eu-zaz.amazon.it^
+@@||aax-eu.amazon.ae^
+@@||aax-eu.amazon.co.uk^
+@@||aax-eu.amazon.co.za^
+@@||aax-eu.amazon.com.be^
+@@||aax-eu.amazon.com.tr^
+@@||aax-eu.amazon.com^
+@@||aax-eu.amazon.de^
+@@||aax-eu.amazon.eg^
+@@||aax-eu.amazon.es^
+@@||aax-eu.amazon.fr^
+@@||aax-eu.amazon.in^
+@@||aax-eu.amazon.it^
+@@||aax-eu.amazon.nl^
+@@||aax-eu.amazon.pl^
+@@||aax-eu.amazon.sa^
+@@||aax-eu.amazon.se^
+@@||aax-events-*.axp.amazon-adsystem.com^
+@@||aax-fe-retail-direct.amazon-adsystem.com^
+@@||aax-fe.amazon.co.jp^
+@@||aax-fe.amazon.com.au^
+@@||aax-fe.amazon.com^
+@@||aax-fe.amazon.sg^
+@@||aax-us-east-retail-direct.amazon-adsystem.com^
+@@||aax-us-east-retail-direct.amazon.com^
+@@||aax-us-iad.amazon.com^
+@@||amazon-value-service.com^
+@@||assoc-redirect.amazon.co.uk^
+@@||assoc-redirect.amazon.com^
+@@||pixamz.com^
+@@||r.audible.de^
+@@||redirect.*.aws.a2z.com^
+! <<< HaGeZi Referral
+!
+! >>> HaGeZi Referral Native (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral-native.txt, Stand 2026-11-28
+@@||redirect.stripe1.prod.experiment.routing.cloudfront.aws.a2z.com^
+@@||redirect.stripe2.prod.experiment.routing.cloudfront.aws.a2z.com^
+@@||redirect.prod.experiment.routing.cloudfront.aws.a2z.com^
+@@||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.ap-southeast.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.eu-central.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.eu-west.3px.axp.amazon-adsystem.com^
+@@||aax-events-pdns-wt.eu-west.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.us-east.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.us-west.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.us-west.3px.axp.amazon-adsystem.com^
+@@||aax-events-pdns-wt.us-west.3px.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.ap-southeast.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell02-wt.ap-southeast.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell01.eu-west.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell01.us-east.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.us-east.aps.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.eu-south.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.eu-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.eu-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-dedicated.eu-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.us-east.ono.axp.amazon-adsystem.com^
+@@||aax-events-dedicated.us-east.ono.axp.amazon-adsystem.com^
+@@||aax-events-pdns-wt.us-east.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell01-cf.fe.us-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-cell02-cf.fe.us-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-pdns-wt.fe.us-west.ono.axp.amazon-adsystem.com^
+@@||aax-events-wt.us-west.ono.axp.amazon-adsystem.com^
+! <<< HaGeZi Referral Native
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||amzn.asia^
+@@||amzn.com^
+! <<< HaGeZi URL-Shortener

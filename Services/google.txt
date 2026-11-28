@@ -1,0 +1,116 @@
+! Title: Google / Android / Chrome
+! Description: Google hosts that are on blocklists and affect Android connectivity.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Reviewed: 2026-11-28
+!
+! --- Blocked by AdGuard DNS filter (gvt2.com). It is tracking, but one report says an Android
+! --- tablet showed "no internet" on Wi-Fi while it was blocked. Comment out to block it.
+@@||beacons.gcp.gvt2.com^
+!
+! --- Opt-in: telemetry, no confirmed breakage.
+! @@||beacons.gvt2.com^
+! @@||firebaselogging-pa.googleapis.com^
+!
+! --- Uebernommen von dontobi (unveraendert)
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+@@|0.client-channel.google.com^$important
+@@|2.android.pool.ntp.org^$important
+@@|accounts.google.com^$important
+@@|analytics.google.com^$important
+@@|android.clients.google.com^$important
+@@|appsbackup-pa.clients6.google.com^$important
+@@|appsbackup-pa.googleapis.com^$important
+@@|appspot-preview.l.google.com^$important
+@@|clients1.google.com^$important
+@@|clients2.google.com^$important
+@@|clients3.google.com^$important
+@@|clients4.google.com^$important
+@@|clients5.google.com^$important
+@@|clients6.google.com^$important
+@@|clientservices.googleapis.com^$important
+@@|cloudconfig.googleapis.com^$important
+@@|cse.google.com^$important
+@@|fonts.googleapis.com^$important
+@@|fonts.gstatic.com^$important
+@@|fundingchoicesmessages.google.com^$important
+@@|geo3.ggpht.com^$important
+@@|geomobileservices-pa.googleapis.com^$important
+@@|googleapis.com^$important
+@@|gstatic.com^$important
+@@|id.google.com^$important
+@@|instantmessaging-pa.googleapis.com^$important
+@@|manifest.googlevideo.com^$important
+@@|myaccount.google.com^$important
+@@|photos.googleapis.com^$important
+@@|play.google.com^$important
+@@|play.googleapis.com^$important
+@@|redirector.googlevideo.com^$important
+@@|survey.g.doubleclick.net^$important
+@@|userlocation.googleapis.com^$important
+@@|video-stats.l.google.com^$important
+@@|yt3.ggpht.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||ad.doubleclick.net^
+@@||adservice.google.*^
+@@||clickserve.dartsearch.net^
+@@||www.googleadservices.com^
+! <<< HaGeZi Referral
+!
+! >>> HaGeZi Referral Native (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral-native.txt, Stand 2026-11-28
+@@||adservice.google.co.id^
+@@||adservice.google.co.il^
+@@||adservice.google.co.in^
+@@||adservice.google.co.jp^
+@@||adservice.google.co.kr^
+@@||adservice.google.co.th^
+@@||adservice.google.co.uk^
+@@||adservice.google.co.za^
+@@||adservice.google.com.ar^
+@@||adservice.google.com.au^
+@@||adservice.google.com.br^
+@@||adservice.google.com.co^
+@@||adservice.google.com.gt^
+@@||adservice.google.com.mx^
+@@||adservice.google.com.pe^
+@@||adservice.google.com.ph^
+@@||adservice.google.com.pk^
+@@||adservice.google.com.tr^
+@@||adservice.google.com.tw^
+@@||adservice.google.com.ua^
+@@||adservice.google.com.vn^
+@@||adservice.google.ae^
+@@||adservice.google.at^
+@@||adservice.google.ca^
+@@||adservice.google.ch^
+@@||adservice.google.com^
+@@||adservice.google.cz^
+@@||adservice.google.de^
+@@||adservice.google.dk^
+@@||adservice.google.es^
+@@||adservice.google.fi^
+@@||adservice.google.fr^
+@@||adservice.google.gr^
+@@||adservice.google.hr^
+@@||adservice.google.hu^
+@@||adservice.google.ie^
+@@||adservice.google.it^
+@@||adservice.google.lt^
+@@||adservice.google.nl^
+@@||adservice.google.no^
+@@||adservice.google.pl^
+@@||adservice.google.ro^
+@@||adservice.google.rs^
+@@||adservice.google.ru^
+@@||adservice.google.se^
+@@||adservice.google.sk^
+@@||adservice.google.vg^
+! <<< HaGeZi Referral Native
+!
+! >>> HaGeZi URL-Shortener (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-urlshortener.txt, Stand 2026-11-28
+@@||g.co^
+@@||page.link^
+! <<< HaGeZi URL-Shortener

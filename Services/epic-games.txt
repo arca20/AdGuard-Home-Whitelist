@@ -1,0 +1,13 @@
+! Title: Epic Games
+! Description: Freigaben fuer Epic Games, uebernommen aus der dontobi-Whitelist.
+! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+!
+@@|epicgames.com^$important
+@@|epicgames.net^$important
+@@|unrealengine.com^$important
+!
+! >>> HaGeZi Referral (generiert von tools/update_hagezi.py - nicht von Hand bearbeiten)
+! Source: https://github.com/hagezi/dns-blocklists (GPL-3.0), whitelist-referral.txt, Stand 2026-11-28
+@@||link.epicgames.com^
+! <<< HaGeZi Referral
