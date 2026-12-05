@@ -172,7 +172,7 @@ Die Spalte „Hebt aktuell Sperren auf" zeigt, wie viele Regeln der Datei am 202
 | XBOX | 64 | – | [Services/xbox.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/xbox.txt) |
 | Xiaomi | 22 | 12 | [Services/xiaomi.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/xiaomi.txt) |
 | Yahoo | 1 | – | [Services/yahoo.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/yahoo.txt) |
-| Youtube | 7 | 1 | [Services/youtube.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/youtube.txt) |
+| Youtube | 12 | 1 | [Services/youtube.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/youtube.txt) |
 | ZooPlus | 2 | – | [Services/zooplus.txt](https://raw.githubusercontent.com/arca20/AdGuard-Home-Whitelist/main/Services/zooplus.txt) |
 
 ### Sperrliste
@@ -275,6 +275,12 @@ Die Antwort `0.0.0.0` bedeutet gesperrt. Eine normale IP-Adresse bedeutet frei.
 | iCloud Privat-Relay | Auf Apple-Geräten in den iCloud-Einstellungen abschalten, sonst läuft Safari am AdGuard vorbei. |
 | Werbung kommt von derselben Domain wie der Inhalt | Per DNS nicht trennbar, zum Beispiel bei YouTube. |
 
+### YouTube zeigt keine Kommentare
+
+Ursache ist die **Sichere Suche** von AdGuard Home (**Einstellungen → Allgemeine Einstellungen**). Ist sie für YouTube aktiv, leitet AdGuard `www.youtube.com` und `youtubei.googleapis.com` auf `restrictmoderate.youtube.com` um. YouTube läuft dann im eingeschränkten Modus, und der blendet Kommentare auf allen Geräten aus, auch in der TV-App. Im Anfragenprotokoll steht bei diesen Anfragen „Sichere Suche", nicht „Gesperrt".
+
+`Services/youtube.txt` nimmt YouTube von der Sicheren Suche aus. Alternativ in AdGuard Home bei der Sicheren Suche den Haken bei YouTube entfernen. Wer den eingeschränkten Modus behalten will, kommentiert die fünf Regeln oben in der Datei aus.
+
 ### Seiten laden mal und mal nicht
 
 Die Ratenbegrenzung von AdGuard Home steht ab Werk auf 20 Anfragen pro Sekunde und gilt für das ganze Heimnetz zusammen. Laden mehrere Geräte gleichzeitig, werden Anfragen kommentarlos verworfen. Abhilfe: Ratenbegrenzung auf `0` stellen, siehe nächster Abschnitt.
@@ -334,6 +340,7 @@ Außer bei M365 sind das Berichte anderer Nutzer und keine Herstellerangaben.
 
 | Datum | Änderung |
 | --- | --- |
+| 2026-12-05 | `Services/youtube.txt`: YouTube wieder von der Sicheren Suche ausgenommen. Die Regeln fehlten seit dem Umbau, dadurch waren Kommentare ausgeblendet. |
 | 2026-11-28 | Ordner `Custom/` entfernt; einzelne eigene Regeln werden direkt in AdGuard Home gepflegt. |
 | 2026-11-28 | Neue Liste `Services/consent-banner.txt`. |
 | 2026-11-28 | dontobi-Blacklist als `Blocklists/tracking.txt` übernommen, weil das Quell-Repo archiviert ist. |

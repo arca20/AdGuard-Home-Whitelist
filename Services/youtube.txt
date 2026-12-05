@@ -1,8 +1,19 @@
 ! Title: Youtube
-! Description: Freigaben fuer Youtube, uebernommen aus der dontobi-Whitelist.
+! Description: Freigaben fuer Youtube: Ausnahme von der Sicheren Suche und Regeln aus der dontobi-Whitelist.
 ! Homepage: https://github.com/arca20/AdGuard-Home-Whitelist
-! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
+! Reviewed: 2026-12-05
 !
+! --- Nimmt Youtube von der Sicheren Suche in AdGuard Home aus. Ohne diese Regeln leitet die
+! --- Sichere Suche Youtube in den eingeschraenkten Modus um, und der blendet Kommentare aus.
+! --- Auskommentieren, wenn der eingeschraenkte Modus gewollt ist.
+@@|www.youtube.com^
+@@|m.youtube.com^
+@@|youtubei.googleapis.com^
+@@|youtube.googleapis.com^
+@@|www.youtube-nocookie.com^
+!
+! --- Uebernommen von dontobi (unveraendert)
+! Source: https://github.com/dontobi/AdGuardHome-Lists (MIT, (c) Tobias 'dontobi' Schug), Stand 2026-11-28
 @@|i.ytimg.com^$important
 @@|i1.ytimg.com^$important
 @@|s.youtube.com^$important
